@@ -94,14 +94,13 @@ I'm a Software Developer with experience in building backend systems, REST APIs,
 
 </div>
 
-## 🐍 Contribution Snake
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/dhruvmalhotra29/dhruvmalhotra29/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+<img src="https://ghchart.rshah.org/409ba5/dhruvmalhotra29" width="100%" alt="GitHub Contributions"/>
 
 </div>
-
 ## 🤝 Let's Connect
 
 <div align="center">
@@ -115,11 +114,3 @@ I'm a Software Developer with experience in building backend systems, REST APIs,
 </a>
 
 <br/><br/>
-
-**💡 "500 days, still optimizing."**
-
-<img src="https://komarev.com/ghpvc/?username=dhruvmalhotra29&style=for-the-badge&color=blueviolet" alt="Profile Views"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%"/>
