@@ -84,12 +84,6 @@ I'm a Software Developer with experience in building backend systems, REST APIs,
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dhruvmalhotra29&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvmalhotra29&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
 <img width="80%" src="https://streak-stats.demolab.com?user=dhruvmalhotra29&theme=tokyonight&hide_border=true" />
 
 </div>
