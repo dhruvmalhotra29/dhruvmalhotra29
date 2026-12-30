@@ -101,16 +101,18 @@ I'm a Software Developer with experience in building backend systems, REST APIs,
 <img src="https://ghchart.rshah.org/409ba5/dhruvmalhotra29" width="100%" alt="GitHub Contributions"/>
 
 </div>
+---
+
 ## 🤝 Let's Connect
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/dhruvmalhotraml/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/dhruvmalhotraml/">
+<img src="https://skillicons.dev/icons?i=linkedin" width="45" />
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://leetcode.com/u/Dhruv_Malhotra/">
+<img src="https://cdn.simpleicons.org/leetcode/FFA116" width="45" />
 </a>
 
-<a href="https://leetcode.com/u/Dhruv_Malhotra/" target="_blank">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<br/><br/>
+</div>
